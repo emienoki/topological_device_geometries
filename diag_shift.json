@@ -1,0 +1,38 @@
+{
+ "none (all unseen)": {
+  "full": 0.0156,
+  "diagonals": 0.0383,
+  "coarse8": 0.0555,
+  "cross": 0.0447
+ },
+ "position (offsets + repulsion U)": {
+  "full": 0.0213,
+  "diagonals": 0.0361,
+  "coarse8": 0.0607,
+  "cross": 0.0423
+ },
+ "cross-talk": {
+  "full": 0.0132,
+  "diagonals": 0.0336,
+  "coarse8": 0.0448,
+  "cross": 0.0475
+ },
+ "temperature + line width": {
+  "full": 0.0118,
+  "diagonals": 0.0516,
+  "coarse8": 0.0555,
+  "cross": 0.0449
+ },
+ "drift + switching": {
+  "full": 0.0137,
+  "diagonals": 0.0357,
+  "coarse8": 0.0502,
+  "cross": 0.0438
+ },
+ "noise + background": {
+  "full": 0.0143,
+  "diagonals": 0.0328,
+  "coarse8": 0.0388,
+  "cross": 0.0287
+ }
+}

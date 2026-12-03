@@ -1,0 +1,32 @@
+{
+ "diagonals": {
+  "mae": 0.0888841524720192,
+  "mae_near_sweet_spot": 0.03283260017633438,
+  "sign_correct": 0.98225,
+  "tuning": {
+   "within_1p5mV": 0.8866666666666667,
+   "median_error_mV": 0.42382213861513307,
+   "mean_measurements": 6.333333333333333
+  }
+ },
+ "coarse8": {
+  "mae": 0.07862350344657898,
+  "mae_near_sweet_spot": 0.029439741745591164,
+  "sign_correct": 0.9805,
+  "tuning": {
+   "within_1p5mV": 0.82,
+   "median_error_mV": 0.6227755262955816,
+   "mean_measurements": 6.04
+  }
+ },
+ "full": {
+  "mae": 0.03413094952702522,
+  "mae_near_sweet_spot": 0.010307957418262959,
+  "sign_correct": 0.994,
+  "tuning": {
+   "within_1p5mV": 0.9733333333333334,
+   "median_error_mV": 0.2531758191751905,
+   "mean_measurements": 4.776666666666666
+  }
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "anti_diag": {
+  "points": 32,
+  "params": 25121,
+  "val_mae": 0.11512322723865509,
+  "familiar": {
+   "mae": 0.11551209539175034,
+   "mae_near_sweet_spot": 0.05261782929301262,
+   "sign_correct": 0.9855,
+   "tuning": {
+    "within_1p5mV": 0.81,
+    "median_error_mV": 0.5933924921906857,
+    "mean_measurements": 6.746666666666667
+   }
+  },
+  "unseen": {
+   "mae": 0.18140573799610138,
+   "mae_near_sweet_spot": 0.17125678062438965,
+   "sign_correct": 0.89025,
+   "tuning": {
+    "within_1p5mV": 0.22,
+    "median_error_mV": 4.13663889521636,
+    "mean_measurements": 12.333333333333334
+   }
+  },
+  "seconds": 32
+ },
+ "main_diag": {
+  "points": 32,
+  "params": 25121,
+  "val_mae": 0.11497145891189575,
+  "familiar": {
+   "mae": 0.11546078324317932,
+   "mae_near_sweet_spot": 0.052012279629707336,
+   "sign_correct": 0.9905,
+   "tuning": {
+    "within_1p5mV": 0.8733333333333333,
+    "median_error_mV": 0.4331706919062901,
+    "mean_measurements": 6.933333333333334
+   }
+  },
+  "unseen": {
+   "mae": 0.16840624809265137,
+   "mae_near_sweet_spot": 0.12708373367786407,
+   "sign_correct": 0.91875,
+   "tuning": {
+    "within_1p5mV": 0.37666666666666665,
+    "median_error_mV": 2.3802764600804336,
+    "mean_measurements": 11.2
+   }
+  },
+  "seconds": 33
+ },
+ "diagonals": {
+  "points": 64,
+  "params": 25441,
+  "val_mae": 0.09279994666576385,
+  "familiar": {
+   "mae": 0.0932689979672432,
+   "mae_near_sweet_spot": 0.027274416759610176,
+   "sign_correct": 0.99325,
+   "tuning": {
+    "within_1p5mV": 0.9333333333333333,
+    "median_error_mV": 0.31183302660558176,
+    "mean_measurements": 5.6033333333333335
+   }
+  },
+  "unseen": {
+   "mae": 0.12980514764785767,
+   "mae_near_sweet_spot": 0.03491722047328949,
+   "sign_correct": 0.97425,
+   "tuning": {
+    "within_1p5mV": 0.6333333333333333,
+    "median_error_mV": 1.1006169373066985,
+    "mean_measurements": 6.386666666666667
+   }
+  },
+  "seconds": 29
+ },
+ "cross": {
+  "points": 64,
+  "params": 25441,
+  "val_mae": 0.10631605237722397,
+  "familiar": {
+   "mae": 0.11266912519931793,
+   "mae_near_sweet_spot": 0.026045221835374832,
+   "sign_correct": 0.973,
+   "tuning": {
+    "within_1p5mV": 0.8233333333333334,
+    "median_error_mV": 0.5016822677615036,
+    "mean_measurements": 5.98
+   }
+  },
+  "unseen": {
+   "mae": 0.15996508300304413,
+   "mae_near_sweet_spot": 0.039520859718322754,
+   "sign_correct": 0.9565,
+   "tuning": {
+    "within_1p5mV": 0.61,
+    "median_error_mV": 1.0421381403041814,
+    "mean_measurements": 6.91
+   }
+  },
+  "seconds": 31
+ },
+ "coarse4": {
+  "points": 16,
+  "params": 20865,
+  "val_mae": 0.12117918580770493,
+  "familiar": {
+   "mae": 0.11752566695213318,
+   "mae_near_sweet_spot": 0.07085231691598892,
+   "sign_correct": 0.97825,
+   "tuning": {
+    "within_1p5mV": 0.81,
+    "median_error_mV": 0.5256577593027485,
+    "mean_measurements": 7.713333333333333
+   }
+  },
+  "unseen": {
+   "mae": 0.15235339105129242,
+   "mae_near_sweet_spot": 0.06659490615129471,
+   "sign_correct": 0.92725,
+   "tuning": {
+    "within_1p5mV": 0.5533333333333333,
+    "median_error_mV": 1.280433186088528,
+    "mean_measurements": 8.51
+   }
+  },
+  "seconds": 8
+ },
+ "coarse8": {
+  "points": 64,
+  "params": 33153,
+  "val_mae": 0.07142486423254013,
+  "familiar": {
+   "mae": 0.07374021410942078,
+   "mae_near_sweet_spot": 0.021540887653827667,
+   "sign_correct": 0.9885,
+   "tuning": {
+    "within_1p5mV": 0.93,
+    "median_error_mV": 0.3760650632303175,
+    "mean_measurements": 5.336666666666667
+   }
+  },
+  "unseen": {
+   "mae": 0.10371912270784378,
+   "mae_near_sweet_spot": 0.05689385533332825,
+   "sign_correct": 0.96375,
+   "tuning": {
+    "within_1p5mV": 0.5833333333333334,
+    "median_error_mV": 1.2634974560302261,
+    "mean_measurements": 7.82
+   }
+  },
+  "seconds": 9
+ },
+ "full": {
+  "points": 1024,
+  "params": 39953,
+  "val_mae": 0.030153045430779457,
+  "familiar": {
+   "mae": 0.030043790116906166,
+   "mae_near_sweet_spot": 0.006297124084085226,
+   "sign_correct": 0.99775,
+   "tuning": {
+    "within_1p5mV": 0.9766666666666667,
+    "median_error_mV": 0.2018947336379786,
+    "mean_measurements": 4.363333333333333
+   }
+  },
+  "unseen": {
+   "mae": 0.0630125030875206,
+   "mae_near_sweet_spot": 0.01666983775794506,
+   "sign_correct": 0.99025,
+   "tuning": {
+    "within_1p5mV": 0.92,
+    "median_error_mV": 0.4710443376537974,
+    "mean_measurements": 4.753333333333333
+   }
+  },
+  "seconds": 155
+ }
+}
